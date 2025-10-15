@@ -1,0 +1,3 @@
+Por favor, adicione aqui o arquivo de áudio 'fifa-theme.mp3' se você tiver os direitos para usá-lo.
+Nome do arquivo esperado: public/fifa-theme.mp3
+Se preferir, use uma faixa livre de direitos e renomeie para fifa-theme.mp3.
